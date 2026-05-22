@@ -10,5 +10,9 @@ public class Funcionario
         get { return nome; }
         set { nome = value; }
     }
-
+     public int? Idade
+    {
+        get { return Idade; }
+        set { Idade = value; }
+    }
 }
